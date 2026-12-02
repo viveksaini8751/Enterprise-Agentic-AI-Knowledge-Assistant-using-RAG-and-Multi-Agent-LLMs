@@ -1,15 +1,33 @@
 
 # Python
 venv/
+.venv/
 __pycache__/
 *.py[cod]
 
 # Secrets
 .env
+.env.*
+!.env.example
 
-# Generated vector database
+# Databases and generated vector storage
 chroma_db/
+*.db
+*.db-shm
+*.db-wal
 
-# Test and cache files
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python caches and tests
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit secrets
 .streamlit/secrets.toml
+
+# Uploaded documents and generated data
+data/uploads/
